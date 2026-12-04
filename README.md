@@ -1,16 +1,4 @@
->
-</head>
-<body>
-
-    <h1>Main Heading</h1>
-    <p>This is a paragraph of text.</p>
-    <a href="https://example.com">This is a link</a>
-
-</body>
-</html>
-talwnd
-<!DOCTYPE html>
-<html lang="en">
+lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
