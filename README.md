@@ -1,6 +1,3 @@
-le=1.0">
-    <title>My Website</title>
-    <style>
         * {
             box-sizing: border-box;
             margin: 0;
