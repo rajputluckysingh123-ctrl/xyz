@@ -2,7 +2,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             box-sizing: border-box;
             margin: 0;rtr
             padding: 0;
-        }
+        }dsfgf
         body {
             font-family: system-ui, -apple-system, sans-serif;
             line-height: 1.6;
