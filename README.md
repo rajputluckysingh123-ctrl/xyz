@@ -9,7 +9,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             color: #333;
         }
         header {vjhvbv
-            background: #1e293b;
+            background: #1e293b;hhbvv
             color: #fff;
             padding: 1rem 2rem;
             display: flex;
