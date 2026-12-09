@@ -17,8 +17,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             align-items: center;
         }
         nav a {
-            color: #fff;
-            text-decoration: none;
+            color: #fff;knxzclkdkl    text-decoration: none;
             margin-left: 1.5rem;
         }
         nav a:hover {
