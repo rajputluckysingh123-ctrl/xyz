@@ -11,8 +11,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
         header {vjhvbv
             background: #1e293b;hhbvv
             color: #fff;
-            padding: 1rem 2rem;
-            display: flex;
+            padding: 1rem 2rem;sfnklfasldnay: flex;
             justify-content: space-between;
             align-items: center;
         }
