@@ -7,7 +7,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             font-family: system-ui, -apple-system, sans-serif;ccc
             line-height: 1.6;hiofsdfizx,mzx.zx.,SNhhs
             znxkxkz
-            color: #333;
+            color: #333;jnjkjjk
         }
         header {vjhvbv
             background: #1e293b;hhbvv
