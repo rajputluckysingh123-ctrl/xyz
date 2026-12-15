@@ -9,8 +9,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             znxkxkzbhhhj
             color: #333;jnjkjjkjkcsabfkfhn
         }hvbukgbbvbhjkjkh
-            background: #1e293b;hhbvv
-            color: #fff;
+            background: #1e293b;hhbvvvcbcvv          color: #fff;
             padding: 1rem 2rem;sfnklfasldnay: flex;
             justify-content: space-between;
             align-items: center;
