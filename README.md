@@ -6,8 +6,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
         body {bbb
             font-family: system-ui, -apple-system, sans-serif;ccc
             line-height: 1.6;hiofsdfizx,mzx.zx.,SNhhsvjbkiiuhio
-            znxkxkzbhhhj
-            color: #333;jnjkjjkjkcsabfkfhn
+            znxkxkzbhhhjm l,m lm ;.#333;jnjkjjkjkcsabfkfhn
         }hvbukgbbvbhjkjkhm, , m l;mlmlg: 1rem 2rem;sfnklfasldnay: flex;
             justify-content: space-between;
             align-items: center;
