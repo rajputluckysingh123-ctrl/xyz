@@ -9,7 +9,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
         }hvbukgbbvbhjkjkhm, , m l;mlmlg: 1rem 2rem;sfnklfasldnay: flex;
             justify-content: space-between;bj,xzb cxbcx     align-items: center;
         }
-        nav a {
+        nav a {xtghdcty
             color: #fff;knxzclkdkl    text-decoration: none;
             margin-left: 1.5rem;
         }
