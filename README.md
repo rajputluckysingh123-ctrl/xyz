@@ -8,8 +8,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             znxkxkzbhhhjm l,m lm ;.#333;jnjkjjkjkcsabfkfhn
         }hvbukgbbvbhjkjkhm, , m l;mlmlg: 1rem 2rem;sfnklfasldnay: flex;
             justify-content: space-between;bj,xzb cxbcx     align-items: center;uiguigv
-        }
-        nav a {xtghdctygtyvuhjui            color: #fff;knxzclkdkl    text-decoration: none;
+        }vhvbiubiohjbjbcxftxtyc           color: #fff;knxzclkdkl    text-decoration: none;
             margin-left: 1.5rem;
         }
         nav a:hover {
