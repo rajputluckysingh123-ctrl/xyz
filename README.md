@@ -11,8 +11,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
         }vhvbiubiohjbjbcxftxtyc           color: #fff;knxzclkdkl    text-decoration: none;
             margin-left: 1.5rem;
         }
-        nav a:hover {
-            text-decoration: underline;jbbnknknkk    }
+        nav a:hover {guighghh          text-decoration: underline;jbbnknknkk    }
         .hero {
             background: #f1f5f9;vhjvjv jk
             text-align: center;
