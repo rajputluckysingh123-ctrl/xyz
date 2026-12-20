@@ -14,8 +14,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
         .hero {
             background: #f1f5f9;vhjvjv jk
             text-align: center;
-            padding: 4rem 2rem;
-        }
+            padding: 4rem 2rem;vyuvyuc uy     }
         .hero h1 {
             font-size: 2.5rem;
             margin-bottom: 1rem;
