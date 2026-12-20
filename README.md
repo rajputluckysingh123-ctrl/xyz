@@ -7,8 +7,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             font-family: system-ui, -apple-system, sans-serif;cccvghghgh        line-height: 1.6;hiofsdfizx,mzx.zx.,SNhhsvjbkiiuhio
             znxkxkzbhhhjm l,m lm ;.#333;jnjkjjkjkcsabfkfhn
         }hvbukgbbvbhjkjkhm, , m l;mlmlg: 1rem 2rem;sfnklfasldnay: flex;
-            justify-content: space-between;bj,xzb cxbcx     align-items: center;uiguigv
-        }vhvbiubiohjbjbcxftxtyc           color: #fff;knxzclkdkl    text-decoration: none;
+            justify-content: space-between;bj,xzb cxbcx     align-items: center;uiguigvcghcvvuvgv        }vhvbiubiohjbjbcxftxtyc           color: #fff;knxzclkdkl    text-decoration: none;
             margin-left: 1.5rem;
         }
         nav a:hover {guighghh          text-decoration: underline;jbbnknknkk    }
