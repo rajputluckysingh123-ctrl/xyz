@@ -12,8 +12,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
         }
         nav a:hover {guighghh          text-decoration: underline;jbbnknknkk    }
         .hero {
-            background: #f1f5f9;vhjvjv jk
-            text-align: center;
+            background: #f1f5f9;vhjvjv jkgv center;
             padding: 4rem 2rem;vyuvyuc uy     }
         .hero h1 {
             font-size: 2.5rem;
