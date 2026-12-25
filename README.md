@@ -8,8 +8,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             znxkxkzbhhhjm l,m lm ;.#333;jnjkjjkjkcsabfkfhn
         }hvbukgbbvbhjkjkhm, , m l;mlmlg: 1rem 2rem;sfnklfasldnay: flex;cvyuvuyc        justify-content: space-between;bj,xzb cxbcx     align-items: center;uiguigvcghcvvuvgv        }vhvbiubiohjbjbcxftxtyc           color: #fff;knxzclkdkl    text-decoration: none;iohnohohnmknionoiphn       margin-left: 1.5rem;uuwe0tier0ti-0r
         nav a:hover {guighghh          text-decoration: underline;jbbnknknkk    }yuhviviuvb     .hero {jfeiorreopjrporoj            background: #f1f5f9;vhjvjv jkgv center;kvyuvyuc uy     }
-        .hero h1 {
-            font-size: 2.5rem;
+        .hero h1 {feiwojfiejriope: 2.5rem;
             margin-bottom: 1rem;
         }hdasiodhiodh
         .btn {
