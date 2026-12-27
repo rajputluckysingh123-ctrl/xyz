@@ -11,13 +11,10 @@ dsffdhdsd m ,m ,mcxhjh        * {
             margin-bottom: 1rem;
         }hdasiodhiodh
         .btn {
-            display: inline-block;cmldsfmdsmf;lvmfd'mf         background: #2563eb;
-            color: #fff;
-            padding: 0.75rem 1.5rem;
-            text-decoration: none;
+            display: inline-block;cmldsfmdsmf;lvmfd'mf         background: #         color: #fff;
+            padding: 0.75rem 1.5rem;  text-decoration: none;
             border-radius: 6px;
-            margin-top: 1rem;
-        }
+            margin-top: 1rem;jxavsjsjsbckcb     }
         main {
             max-width: 900px;
             margin: 2rem auto;
