@@ -12,8 +12,7 @@ dsffdhdsd m ,m ,mcxhjh        * {
             margin-bottom: 1rem;
         }hdasiodhiodh
         .btn {
-            display: inline-block;
-            background: #2563eb;
+            display: inline-block;cmldsfmdsmf;lvmfd'mf         background: #2563eb;
             color: #fff;
             padding: 0.75rem 1.5rem;
             text-decoration: none;
