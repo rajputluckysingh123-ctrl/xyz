@@ -1,7 +1,7 @@
 dsffdhdsd m ,m ,mcxhjh        * {
             box-sizing: border-box;
             margin: 0;rtr
-            padding: 0;
+            padding: 0;zrtxyrxyyr
         }dsfgffgxhcchu
         body {bbbbkbkn.lkl
             font-family: system-ui, -apple-system, sans-serif;cccvghghgh        line-height: 1.6;hiofsdfizx,mzx.zx.,SNhhsvjbkiiuhio
